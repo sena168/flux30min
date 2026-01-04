@@ -9,7 +9,7 @@
     "dev:kill": "npx kill-port --port 3000 && npm run dev"
   },
   "dependencies": {
-    "next": "latest",
+    "next": "15.5.8",
     "react": "latest",
     "react-dom": "latest"
   },
